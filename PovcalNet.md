@@ -6,3 +6,8 @@ The World Bank released software to reliably calculate poverty measures from gro
 
 ### Documentation
 
+| parameter | type   | example | notes             |
+|-----------|--------|---------|-------------------|
+| country   | string | AUS     | ISO3 country code |
+|           |        |         |                   |
+|           |        |         |                   |
