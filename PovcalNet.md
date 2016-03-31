@@ -6,6 +6,8 @@ The World Bank released software to reliably calculate poverty measures from gro
 
 ### Documentation
 
+The endpoint will calculate the number of people living below the supplied poverty line (2005 PPP $) for the supplied country *for all available survey years*.  This web service **exactly** replicates the analysis found on the [PovcalNet website](http://iresearch.worldbank.org/PovcalNet/index.htm?2), but restructures the response for broader web development and research.
+
 **Endpoint**: 
 
 http://localhost:8080/povcal
