@@ -6,8 +6,34 @@ The World Bank released software to reliably calculate poverty measures from gro
 
 ### Documentation
 
-| parameter | type   | example | notes             |
-|-----------|--------|---------|-------------------|
-| country   | string | AUS     | ISO3 country code |
-|           |        |         |                   |
-|           |        |         |                   |
+**Endpoint**: 
+
+http://localhost:8080/povcal
+
+| parameter | type   | example | notes                     |
+|-----------|--------|---------|---------------------------|
+| country   | string | AUS     | ISO3 country code         |
+| povline   | float  | 1.95    | Daily income (2005 PPP $) |
+
+**Example**:
+
+```bash
+http://localhost:8080/povcal?country=AUS&povline=1.9
+```
+```json
+{
+    "count": 8, 
+    "results": [
+        {"impoverished": 149272, "year": 1981, "population": 14927000}, 
+        {"impoverished": 157736, "year": 1985, "population": 15758000}, 
+        {"impoverished": 113668, "year": 1989, "population": 16814400}, 
+        {"impoverished": 242504, "year": 1995, "population": 18072000}, 
+        {"impoverished": 261296, "year": 2001, "population": 19413000}, 
+        {"impoverished": 269977, "year": 2003, "population": 19895400}, 
+        {"impoverished": 141725, "year": 2008, "population": 21249200}, 
+        {"impoverished": 147825, "year": 2010, "population": 22031800}
+    ], 
+    "poverty_line": 1.9, 
+    "country": "AUS"
+}
+```
