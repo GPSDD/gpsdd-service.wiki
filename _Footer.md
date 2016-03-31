@@ -1,1 +1,1 @@
-![gpsdd-logo](https://static1.squarespace.com/static/55f7418ce4b0c5233375af19/t/560214abe4b03fc4a33b19f8/1459454427410/?format=400w)
+![gpsdd-logo](http://earthzine.org/wp-content/uploads/2015/11/SustainableDevelopment.png)
