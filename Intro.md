@@ -1,1 +1,0 @@
-The objective of this Wiki is to centralize the developer pages for the various endpoints written by the GPSDD.  Each individual Wiki page serves as documentation for an individual service.  As you edit the existing services, adding features or endpoints, ensure that these changes are reflected here (once the service is pushed to production).
