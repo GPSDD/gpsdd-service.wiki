@@ -21,19 +21,19 @@ http://localhost:8080/povcal?country=BRA&begin=2010-01-01&end=2013-01-01
 ```
 ```json
 {
-    "count": 8, 
-    "results": [
-        {"impoverished": 149272, "year": 1981, "population": 14927000}, 
-        {"impoverished": 157736, "year": 1985, "population": 15758000}, 
-        {"impoverished": 113668, "year": 1989, "population": 16814400}, 
-        {"impoverished": 242504, "year": 1995, "population": 18072000}, 
-        {"impoverished": 261296, "year": 2001, "population": 19413000}, 
-        {"impoverished": 269977, "year": 2003, "population": 19895400}, 
-        {"impoverished": 141725, "year": 2008, "population": 21249200}, 
-        {"impoverished": 147825, "year": 2010, "population": 22031800}
-    ], 
-    "poverty_line": 1.9, 
-    "country": "AUS"
+    "meta": {
+        "source": "WRI/CGD",
+        "coverage": "Humid tropical forest biome",
+        "timescale": "January 2006–August 2015",
+        "updates": "N/A",
+        "resolution": "500 x 500 meters (MODIS)",
+        "units": "Alerts",
+        "description": "Identifies areas of likely tree cover loss",
+        "name": "FORMA tree cover loss alerts",
+        "id": "forma-alerts"
+    },
+    "country": "BRA",
+    "deforestation": 161875
 }
 ```
 
